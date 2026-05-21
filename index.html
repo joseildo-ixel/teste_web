@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo Completo</title>
+
+    <style>
+        /* ==========================
+           VARIÁVEIS CSS
+        ========================== */
+        :root {
+            --cor-principal: #2563eb;
+            --cor-secundaria: #1e40af;
+            --cor-fundo: #f4f4f4;
+            --cor-texto: #333;
+            --raio: 10px;
+        }
+
+        /* ==========================
+           MOBILE FIRST
+        ========================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+        }
+
+        header {
+            background-color: var(--cor-principal);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            flex-direction: column;
+            background-color: var(--cor-secundaria);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a:hover {
+            background-color: var(--cor-principal);
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: var(--raio);
+        }
+
+        footer {
+            background-color: var(--cor-principal);
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* ==========================
+           MEDIA QUERY - TABLET
+        ========================== */
+        @media (min-width: 768px) {
+            nav {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            main {
+                max-width: 900px;
+                margin: auto;
+            }
+        }
+
+        /* ==========================
+           MEDIA QUERY - DESKTOP
+        ========================== */
+        @media (min-width: 1200px) {
+            body {
+                font-size: 18px;
+            }
+
+            section {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HTML SEMÂNTICO -->
+    <header>
+        <h1>Meu Site Responsivo</h1>
+        <p>HTML Semântico + Mobile First + Media Queries + Variáveis CSS</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Serviços</a>
+        <a href="#">Contato</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Bem-vindo</h2>
+            <p>
+                Este exemplo utiliza HTML semântico, variáveis CSS,
+                abordagem Mobile First e Media Queries para adaptação
+                em diferentes tamanhos de tela.
+            </p>
+        </section>
+
+        <article>
+            <section>
+                <h2>Notícia</h2>
+                <p>
+                    O layout começa otimizado para celulares e se adapta
+                    automaticamente para tablets e desktops.
+                </p>
+            </section>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
